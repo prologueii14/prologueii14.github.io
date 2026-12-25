@@ -27,7 +27,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 /* Intro */
 header {
-  display: flex; align-items: center; gap: 2.5rem;
+  display: flex; align-items: center; justify-content: center; gap: 2.5rem;
   padding: 3.5rem var(--gutter);
 }
 .portrait { flex: none; width: 10rem; height: 10rem; border-radius: 50%; }
@@ -40,7 +40,7 @@ header p { margin: 0; color: var(--muted); }
 nav { position: sticky; top: 0; z-index: 1; background: #fff; border-block: 1px solid var(--rule); }
 nav div {
   padding: .75rem var(--gutter);
-  display: flex; flex-wrap: wrap; gap: .2rem 1.5rem; font-size: .95rem;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1.5rem; font-size: .95rem;
 }
 nav a { text-decoration: none; }
 nav a:hover { text-decoration: underline; }
@@ -82,7 +82,7 @@ main section p { margin: 0 0 .8rem; max-width: 44rem; }
 
 /* Photography page: rows keep each photo's proportions; --r is width ÷ height */
 .photo-page { --width: 84rem; }
-.photo-page header { padding-block: 2.5rem 2rem; }
+.photo-page header { justify-content: flex-start; padding-block: 2.5rem 2rem; }
 .photo-page h1 { margin-top: 1rem; }
 .photo-page main { padding-top: 0; }
 .wall { --h: 21rem; display: flex; flex-wrap: wrap; gap: .6rem; }
@@ -114,7 +114,9 @@ footer { padding: 1.25rem var(--gutter) 2rem; color: var(--muted); font-size: .9
 }
 
 @media (max-width: 38rem) {
-  header { flex-direction: column; align-items: flex-start; gap: 1.25rem; padding-block: 2.25rem; }
+  header { flex-direction: column; gap: 1.25rem; padding-block: 2.25rem; text-align: center; }
+  .links { justify-content: center; }
+  .photo-page header { align-items: flex-start; text-align: left; }
   .portrait { width: 7.5rem; height: 7.5rem; }
   nav { position: static; }
   html { scroll-padding-top: 1rem; }
