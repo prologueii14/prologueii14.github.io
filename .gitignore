@@ -1,0 +1,6 @@
+# Full-size photo originals stay on this computer; web copies are in gallery/
+/photos/
+/pic/
+/_DSC*.JPG
+/IMG_*.JPG
+.DS_Store
